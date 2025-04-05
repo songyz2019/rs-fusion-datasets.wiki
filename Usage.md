@@ -4,10 +4,19 @@
 
 # Limitations
 ## Download 
-We download dataset from official website and pastbin.com. Make sure you can access these websites.
-1. Houston2013 dataset: https://machinelearning.ee.uh.edu/?page_id=459
-2. Muufl dataset: https://github.com/GatorSense/MUUFLGulfport
-3. 
+We download datasets from these urls. Make sure you can access these websites.
+```yaml
+Houston2013: 
+ - https://machinelearning.ee.uh.edu/2egf4tg8hial13gt/2013_DFTC.zip
+ - https://github.com/songyz2019/fetch_houston2013/raw/8539c932284a0d2ae60e7f968f430c42d4d1c09a/data/2013_IEEE_GRSS_DF_Contest_Samples_VA.txt 
+ - https://pastebin.com/raw/FJyu5SQX
+Muufl: 
+ - https://github.com/GatorSense/MUUFLGulfport
+Trento:
+ - https://github.com/tyust-dayu/Trento/archive/b4afc449ce5d6936ddc04fe267d86f9f35536afd.zip
+```
+These urls may change in the future, check the source code for the latest urls.
+
 
 ## Caching
-Sometimes, caches may cause bugs, remove ~/scikit_learn_data to clean cache and try again.
+Sometimes, caches may cause bugs, you may remove `~/scikit_learn_data` to clean cache and try again.
