@@ -13,3 +13,6 @@ So the best practice to release a stable version is:
 the best practice to release an unstable version is:
 1. Check if the previous stable version is correctly tagged
 2. Trigger the `uv-publish.yml`, or (locally) run `etc/bump-version.bash` to set the `version` in `pyproject.toml` automatically, and `uv publish`.
+
+# Branding
+1. PyPI pre-release version badge are not supported: https://github.com/badges/shields/issues/4692
