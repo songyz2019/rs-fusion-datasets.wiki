@@ -2,4 +2,14 @@
 
 # Project Structure
 
-#
+# Publish
+uv doesn't support automatically bump version, see https://github.com/astral-sh/uv/issues/6298 .
+
+An elegant workaround is using dunamai to calculate version number **from git tag**. And `git tag` should be the only source of version numbers.  
+So the best practice to release a stable version is:
+1. Create a release in GitHub, or (locally) run `git tag v<x.y.z>`
+2. Trigger the `uv-publish.yml`, or (locally) run `etc/bump-version.bash` to set the `version` in `pyproject.toml` automatically, and `uv publish`.
+
+the best practice to release an unstable version is:
+1. Check if the previous stable version is correctly tagged
+2. Trigger the `uv-publish.yml`, or (locally) run `etc/bump-version.bash` to set the `version` in `pyproject.toml` automatically, and `uv publish`.
