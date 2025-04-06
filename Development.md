@@ -1,6 +1,14 @@
 # Build
+We use uv as a project manager:
+1. Install [uv](https://docs.astral.sh/uv/)
+2. Run `uv build` to build `.whl`
+3. Run `uv run python tests/test.py` to test the package.
 
 # Project Structure
+The project can be divided into three parts:
+1. a data fetcher
+2. a torch datasets
+3. some utils
 
 # Publish
 uv doesn't support automatically bump version, see https://github.com/astral-sh/uv/issues/6298 .
