@@ -16,3 +16,16 @@ the best practice to release an unstable version is:
 
 # Branding
 1. PyPI pre-release version badge are not supported: https://github.com/badges/shields/issues/4692
+
+# etc
+## Naming
+> There are only two hard things in Computer Science: cache invalidation and naming things.
+> -- Phil Karlton
+
+To avoid this issue, we use this naming method in the future:
+1. The class and typing are `PacalCase`, the const value are `ALL_UPPER_CASE`, and everything else should be `snake_case`
+2. The package naming may be a huge problem, but let it go
+3. Use clear words: use `channel` instead of `band`, `hsi` instead of `casi`, `lidar` instead of `dsm`
+
+## off-by-1 errors
+There's background and labels, the sparse matrix make 0 to be the background. So the label starts from 1 ...
