@@ -17,6 +17,10 @@ Trento:
 ```
 These urls may change in the future, check the source code for the latest urls.
 
+## Non-odd patch_size
+Internally, the `patch_size` is converted to `patch_radius`, so the Non-odd `patch_size` is not recommended. But here's how non-odd `patch_size` works:
+1. The "center pixel" (aka. the pixel for classification) is actually at the right-bottom pixel of the center location: `center_pixel=img[patch_size//2, patch_size//2]`
+2. The actually patch_size equals to the patch_size argument for compatbility. This is implementd by a small trick to work with `patch_radius`.
 
 ## Caching
 Sometimes, caches may cause bugs, you may remove `~/scikit_learn_data` to clean cache and try again.
