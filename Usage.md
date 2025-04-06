@@ -1,6 +1,17 @@
-# Install
-
 # Quick Start
+The quick start steps is in the [README.md](https://github.com/songyz2019/fetch_houston2013), since maintancing two documents and manually syncing them is actually an quite difficult thing.
+
+# Install
+1. Install via pip: `pip install fetch_houston2013`
+2. No conda package
+3. Install via uv: `uv add fetch_houston2013`
+
+## Dependencies
+We depends on serveral packages like numpy, scipy, scikit-image, jaxtyping and rasterio, if you're installing via pip and worries that fetch_houston2013 will break your environments, check `pyproject.toml` before installing.  
+PyTorch is a "soft" or "optional" dependency, we didn't add it to `pyproject.toml` in case some people using non-deeplearning framworks. If you're using torch, make sure you're using a newer version and please notice that if torch is installed, import fetch_houston2013 will autmatically import torch.
+
+# API
+All image in this package is 'CHW' format.
 
 # Limitations
 ## Download 
