@@ -27,10 +27,9 @@ the best practice to release an unstable version is:
 
 # etc
 ## Naming
-> There are only two hard things in Computer Science: cache invalidation and naming things.
-> -- Phil Karlton
+"There are only two hard things in Computer Science: cache invalidation and naming things." (Phil Karlton). As a small project, we met both: The download cache and the API naming.
 
-To avoid this issue, we use this naming method in the future:
+To avoid naming issue, we use this naming method in the future:
 1. The class and typing are `PacalCase`, the const value are `ALL_UPPER_CASE`, and everything else should be `snake_case`
 2. The package naming may be a huge problem, but let it go
 3. Use clear words: use `channel` instead of `band`, `hsi` instead of `casi`, `lidar` instead of `dsm`
