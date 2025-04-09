@@ -10,7 +10,10 @@ The quick start steps is in the [README.md](https://github.com/songyz2019/fetch_
 We depends on serveral packages like numpy, scipy, scikit-image, jaxtyping and rasterio, if you're installing via pip and worries that fetch_houston2013 will break your environments, check `pyproject.toml` before installing.  
 PyTorch is a "soft" or "optional" dependency, we didn't add it to `pyproject.toml` in case some people using non-deeplearning framworks. If you're using torch, make sure you're using a newer version and please notice that if torch is installed, import fetch_houston2013 will autmatically import torch.
 
-# API
+# API Docs
+Run `python -m pydoc -b fetch_houston2013` to see the API doc
+
+# Format Standard
 All image in this package is 'CHW' format.
 
 # Limitations
