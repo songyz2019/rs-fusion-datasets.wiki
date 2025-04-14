@@ -36,3 +36,10 @@ To avoid naming issue, we use this naming method in the future:
 
 ## off-by-1 errors
 There's background and labels, the sparse matrix make 0 to be the background. So the label starts from 1 ...
+
+## Rasterio warnings
+It won't affect the data:
+```text
+WARNING:rasterio._env:CPLE_AppDefined in 2013_IEEE_GRSS_DF_Contest_CASI.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.    
+WARNING:rasterio._env:CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
+```
