@@ -26,6 +26,9 @@ the best practice to release an unstable version is:
 1. PyPI pre-release version badge are not supported: https://github.com/badges/shields/issues/4692
 
 # etc
+## What to load, what not
+We won't add any dataset that are available in other dataloaders, like torchgeo
+
 ## Naming
 "There are only two hard things in Computer Science: cache invalidation and naming things." (Phil Karlton). As a small project, we met both: The download cache and the API naming.
 
