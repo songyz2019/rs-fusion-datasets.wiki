@@ -4,14 +4,14 @@ The quick start steps is in the [README.md](https://github.com/songyz2019/fetch_
 # Install
 1. Install via pip: `pip install fetch_houston2013`
 2. No conda package
-3. Install via uv: `uv add fetch_houston2013`
+3. Install via uv: `uv add rs-fusion-datasets`
 
 ## Dependencies
-We depends on serveral packages like numpy, scipy, scikit-image, jaxtyping and rasterio, if you're installing via pip and worries that fetch_houston2013 will break your environments, check `pyproject.toml` before installing.  
-PyTorch is a "soft" or "optional" dependency, we didn't add it to `pyproject.toml` in case some people using non-deeplearning framworks. If you're using torch, make sure you're using a newer version and please notice that if torch is installed, import fetch_houston2013 will autmatically import torch.
+We depends on serveral packages like numpy, scipy, scikit-image, jaxtyping and rasterio, if you're installing via pip and worries that rs-fusion-datasets will break your environments, check `pyproject.toml` before installing.  
+PyTorch is a "soft" or "optional" dependency, we didn't add it to `pyproject.toml` in case some people using non-deeplearning framworks. If you're using torch, make sure you're using a newer version and please notice that if torch is installed, import rs-fusion-datasets will autmatically import torch.
 
 # API Docs
-Run `python -m pydoc -b fetch_houston2013` to see the API doc
+Run `python -m pydoc -b rs_fusion_datasets` to see the API doc
 
 # Format Standard
 All image in this package is 'CHW' format.
@@ -32,12 +32,12 @@ Trento:
 These urls may change in the future, check the source code for the latest urls.
 
 ## Non-odd patch_size
-Internally, the `patch_size` is converted to `patch_radius`, so the Non-odd `patch_size` is not recommended. But here's how non-odd `patch_size` works:
+Non-odd `patch_size`s are not recommended. But here's how non-odd `patch_size` works:
 1. The "center pixel" (aka. the pixel for classification) is actually at the right-bottom pixel of the center location: `center_pixel=img[patch_size//2, patch_size//2]`
 2. The actually patch_size equals to the patch_size argument for compatbility. This is implementd by a small trick to work with `patch_radius`.
 
 ## Caching
-Sometimes, caches may cause bugs, you may remove `~/scikit_learn_data` to clean cache and try again.
+Sometimes, caches may cause bugs, you may remove `~/scikit_learn_data/<your dataset>` to clean cache and try again.
 
 
 # Debugging
@@ -51,4 +51,4 @@ logging.basicConfig(level=logging.DEBUG)
 ## Python 3.8 and earlier version
 Type annotions like `Optional[str]` is not supported, so we decided to drop the support of python 3.8.  
 It's still possible to support Python 3.8 and earlier version if we remove type annotions.  
-But fetch_houston2013 is a new package and, well, most old project using Python 3.8 and earlier won't have interest using a new package.  
+But rs-fusion-datasets is a new package and, well, most old project using Python 3.8 and earlier won't have interest using a new package.  
