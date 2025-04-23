@@ -12,6 +12,7 @@ PyTorch is a "soft" or "optional" dependency, we didn't add it to `pyproject.tom
 
 # API Docs
 Run `python -m pydoc -b rs_fusion_datasets` to see the API doc
+The code is clear and straightforward now, so read the code is easy. We'll add docs before it gets diffucult to read
 
 # Format Standard
 All image in this package is 'CHW' format.
