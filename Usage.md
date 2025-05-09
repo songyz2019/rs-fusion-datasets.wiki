@@ -64,3 +64,6 @@ Enable debug logging：
 import logging
 logging.basicConfig(level=logging.DEBUG)
 ```
+
+## How to make multi-scale patches?
+The datasets will only support one patch_size. For multi-scaling, set the `patch_size` to the max of your patch sizes and use `torchvision.transforms.v2.CenterCrop` to crop it into small ones.
