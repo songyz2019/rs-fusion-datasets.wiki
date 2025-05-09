@@ -7,6 +7,17 @@ The quick start steps is in the [README.md](https://github.com/songyz2019/fetch_
 3. Install via uv: `uv add rs-fusion-datasets`
 
 # FAQ
+## Does the labels start from 0 or 1?
+1. In data-fetchers (for example: `fetch_houston2013`):
+    * Backgroud pixels (or unclassied pixels) are marked as 0
+    * Real labels (for example, trees) start from 1.  
+2. In torch datasets (for example: `Houston2013`):
+    * Backgroud pixels (or unclassied pixels) are not included
+    * Real labels (for example, trees) start from onehoted 0. Real labels look like `[1 0 0 ... 0]`, `[0 1 0 ... 0]`, `[0 0 1 ... 0]`, ..., `[0 0 0 ... 1]`.
+
+## CHW or HWC?
+All image in this package is 'CHW' format.
+
 ## Why there's a suffix in some fetchers and datasets?
 The suffix is a uid for the variation of a dataset. Which means it's edited (but other people) and redistributed. For example, `Houston2018Ouc` means it's not the originally distributed dataset and edited by someone marked as `ouc` by us. You should consider the suffix as a random string suffix instead of the name of someone. As for why we do not provide some original datasets, there're many reasons, for example, the orignal distributed datasets are too big, too difficult for loading, already exists in other dataloaders like torchgeo, etc.
 
@@ -36,9 +47,6 @@ Trento:
 ```
 These urls may change in the future, check the source code for the latest urls.
 Sometimes, caches may cause bugs, you may remove `~/scikit_learn_data/<your dataset>` to clean cache and try again.
-
-## CHW or HWC?
-All image in this package is 'CHW' format.
 
 ## Works with/without torch
 We depends on serveral packages like numpy, scipy, scikit-image, jaxtyping and rasterio, if you're installing via pip and worries that rs-fusion-datasets will break your environments, check `pyproject.toml` before installing.  
