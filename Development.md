@@ -46,3 +46,8 @@ It won't affect the data:
 WARNING:rasterio._env:CPLE_AppDefined in 2013_IEEE_GRSS_DF_Contest_CASI.tif: TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.    
 WARNING:rasterio._env:CPLE_AppDefined in TIFFReadDirectory:Sum of Photometric type-related color channels and ExtraSamples doesn't match SamplesPerPixel. Defining non-color channels as ExtraSamples.
 ```
+<!--
+# Why I re-invented the wheel?
+For anyone in this research area, you probaly already have a codebase from your lab or the Internet. I have read the full original [please-stop-re-inventing-the-wheel blog post](https://learn.microsoft.com/en-us/archive/blogs/dustin_andrews/please-stop-re-inventing-the-wheel), and found that, the prerequirement of stop-re-inventing-the-wheel is that, there're already good wheels, (at least not awful wheels, like CMake, hahah). But the fact is, almost everyone's code need to be read from zero, and some codes are difficult for beginners to read and time wasiting for normal researcher.  
+I'm not a good researcher in my area, but I think I can be a helpful enginner for other researchers facing the same issues. We need a standard, or at least an identifiable way to load datasets. Figuring out which version of the dataset that a paper uses and how it's preprocessed should not cost you an afternoon reading 500 lines of code.  
+-->
